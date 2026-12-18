@@ -1,0 +1,8 @@
+# API output and real contact/authorisation sheets stay local (personal data, YouTube API storage limits)
+output/
+*.csv
+!templates/*.csv
+.env
+.venv/
+__pycache__/
+*.pyc
